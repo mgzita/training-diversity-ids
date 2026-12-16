@@ -1,0 +1,185 @@
+{
+  "src_cic18_unsw": {
+    "source_envs": [
+      "cic18",
+      "unsw"
+    ],
+    "run_with": "lodo-cic17",
+    "fit_rows": 899962,
+    "n_features": 22,
+    "features": [
+      "bwd_avg_bytes_bulk",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_packet_length_mean",
+      "bwd_packet_length_std",
+      "bwd_packets_s",
+      "destination_port",
+      "flow_bytes_s",
+      "flow_duration",
+      "flow_iat_std",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_packet_length_mean",
+      "fwd_packets_s",
+      "init_win_bytes_backward",
+      "init_win_bytes_forward",
+      "subflow_bwd_bytes",
+      "subflow_bwd_packets",
+      "subflow_fwd_bytes",
+      "subflow_fwd_packets",
+      "total_backward_packets"
+    ],
+    "feature_selection": "re-selected (Spearman, 50,000 flows) from source benign training data only",
+    "fit_on": "benign train partitions of the source environments only",
+    "clip": [
+      -10,
+      10
+    ],
+    "seeds_for_split": 42
+  },
+  "src_cic17_unsw": {
+    "source_envs": [
+      "cic17",
+      "unsw"
+    ],
+    "run_with": "lodo-cic18",
+    "fit_rows": 948541,
+    "n_features": 18,
+    "features": [
+      "bwd_avg_bytes_bulk",
+      "bwd_iat_mean",
+      "bwd_iat_std",
+      "bwd_packet_length_mean",
+      "bwd_packet_length_std",
+      "bwd_packets_s",
+      "destination_port",
+      "flow_bytes_s",
+      "flow_duration",
+      "fwd_avg_bytes_bulk",
+      "fwd_avg_packets_bulk",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_packet_length_mean",
+      "init_win_bytes_backward",
+      "init_win_bytes_forward",
+      "subflow_fwd_bytes"
+    ],
+    "feature_selection": "original selection (50,000 CIC17 benign flows; CIC17 is a source environment)",
+    "fit_on": "benign train partitions of the source environments only",
+    "clip": [
+      -10,
+      10
+    ],
+    "seeds_for_split": 42
+  },
+  "src_cic17_cic18": {
+    "source_envs": [
+      "cic17",
+      "cic18"
+    ],
+    "run_with": "lodo-unsw, matched2",
+    "fit_rows": 936711,
+    "n_features": 18,
+    "features": [
+      "bwd_avg_bytes_bulk",
+      "bwd_iat_mean",
+      "bwd_iat_std",
+      "bwd_packet_length_mean",
+      "bwd_packet_length_std",
+      "bwd_packets_s",
+      "destination_port",
+      "flow_bytes_s",
+      "flow_duration",
+      "fwd_avg_bytes_bulk",
+      "fwd_avg_packets_bulk",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_packet_length_mean",
+      "init_win_bytes_backward",
+      "init_win_bytes_forward",
+      "subflow_fwd_bytes"
+    ],
+    "feature_selection": "original selection (50,000 CIC17 benign flows; CIC17 is a source environment)",
+    "fit_on": "benign train partitions of the source environments only",
+    "clip": [
+      -10,
+      10
+    ],
+    "seeds_for_split": 42
+  },
+  "src_cic17": {
+    "source_envs": [
+      "cic17"
+    ],
+    "run_with": "single",
+    "fit_rows": 492645,
+    "n_features": 18,
+    "features": [
+      "bwd_avg_bytes_bulk",
+      "bwd_iat_mean",
+      "bwd_iat_std",
+      "bwd_packet_length_mean",
+      "bwd_packet_length_std",
+      "bwd_packets_s",
+      "destination_port",
+      "flow_bytes_s",
+      "flow_duration",
+      "fwd_avg_bytes_bulk",
+      "fwd_avg_packets_bulk",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_packet_length_mean",
+      "init_win_bytes_backward",
+      "init_win_bytes_forward",
+      "subflow_fwd_bytes"
+    ],
+    "feature_selection": "original selection (50,000 CIC17 benign flows; CIC17 is a source environment)",
+    "fit_on": "benign train partitions of the source environments only",
+    "clip": [
+      -10,
+      10
+    ],
+    "seeds_for_split": 42
+  },
+  "src_unsw": {
+    "source_envs": [
+      "unsw"
+    ],
+    "run_with": "singleunsw",
+    "fit_rows": 455896,
+    "n_features": 19,
+    "features": [
+      "bwd_avg_bytes_bulk",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_iat_std",
+      "bwd_packet_length_mean",
+      "bwd_packet_length_std",
+      "bwd_packets_s",
+      "destination_port",
+      "flow_bytes_s",
+      "fwd_avg_bytes_bulk",
+      "fwd_avg_packets_bulk",
+      "fwd_iat_min",
+      "fwd_packet_length_mean",
+      "init_win_bytes_backward",
+      "subflow_bwd_bytes",
+      "subflow_bwd_packets",
+      "subflow_fwd_bytes",
+      "subflow_fwd_packets",
+      "total_length_of_fwd_packets"
+    ],
+    "feature_selection": "re-selected (Spearman, 50,000 flows) from source benign training data only",
+    "fit_on": "benign train partitions of the source environments only",
+    "clip": [
+      -10,
+      10
+    ],
+    "seeds_for_split": 42
+  }
+}
